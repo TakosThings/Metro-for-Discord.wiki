@@ -1,5 +1,3 @@
-# Config Options
-
 ## BetterDiscord
 BetterDiscord should ensure they have the following options **Disabled**
 * Dark Mode - (Causes conflicts with some parts of the theme)

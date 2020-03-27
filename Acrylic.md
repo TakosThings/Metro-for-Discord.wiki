@@ -1,5 +1,3 @@
-# Acrylic
-
 From v3.14.0 users may change the background image used in acrylic effects by modifying the CSS file.
 
 ## Steps

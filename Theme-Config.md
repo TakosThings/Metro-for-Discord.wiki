@@ -16,7 +16,7 @@ As of v3.14.0 colours must be supplied in an RGB format separated by commas.
 | `0, 120, 215, 1`   | ❌ Incorrect, the alpha channel is not needed |
 | `rgb(0, 120, 215)` | ❌ Incorrect, don't include `rgb()` (or `rgba()`) |
 | `#0078D7`          | ❌ Incorrect, this is HEX format and is not compatible |
-| `212, 97%, 43%`    | ❌ Incorrect, this is HSLA format and is not compatible |
+| `212, 97%, 43%`    | ❌ Incorrect, this is HSL format and is not compatible |
 
 **Accent Colour**  
 The Accent colour is used to provide emphasis on some elements in the theme.

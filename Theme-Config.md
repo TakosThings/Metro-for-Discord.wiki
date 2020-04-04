@@ -7,7 +7,8 @@ BetterDiscord should ensure they have the following options **Disabled**
 ## Theme variables
 Some variables are provided to allow you to personalise the theme to your liking. These variables are changed by editing the CSS file you download.
 
-As of v3.14.0 colours must be supplied in an RGB format separated by commas.
+As of v3.14.0 colours must be supplied in an RGB format separated by commas.  
+Use a tool like [Converting Colors](https://convertingcolors.com/hex-color-0078D7.html?search=Hex(0078D7)) to convert your accent colour.
 |||
 |-|-|
 | `0, 120, 215`      | ✔ Correct |

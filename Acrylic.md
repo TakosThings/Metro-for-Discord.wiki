@@ -16,4 +16,4 @@ From v3.14.0 users may change the background image used in acrylic effects by mo
   * You can disable background repeat by adding `background-repeat: no-repeat;`
 
 ## Helpful links
-* [Sample backgrounds](https://imgur.com/a/LBlnYN5) album. These images are all 2560x1440 and have been compressed. These were all taken in [Mirror's Edge](https://store.steampowered.com/app/17410/Mirrors_Edge/)
+* [Sample backgrounds](https://imgur.com/a/LBlnYN5) album. These images are all 2560x1440 and have been compressed. They were all taken in _[Mirror's Edge](https://store.steampowered.com/app/17410/Mirrors_Edge/)_

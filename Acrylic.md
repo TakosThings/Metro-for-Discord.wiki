@@ -7,7 +7,7 @@ From v3.14.0 users may change the background image used in acrylic effects by mo
 ## Things to know
 * The URL **must** start with `https://`.
 * The URL **must** be a direct link to the image (and will with an extension such as `.jpg`, `.png`, etc). Right click an image and select _Copy image address_ (or your browser's equivalent).
-* GIFs will increase Discord's CPU usage, so don't do it.
+* Animated GIFs will increase Discord's CPU usage.
 * The image does not need to be high quality. You can see the default image has been compressed to reduce the file size!
 * The image should be the size of your monitor or close to it. The image will be resized automatically to fit the Discord window.
 

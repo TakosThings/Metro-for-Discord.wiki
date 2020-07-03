@@ -1,5 +1,5 @@
 ## BetterDiscord
-BetterDiscord should ensure they have the following options **Disabled**
+BetterDiscord users must ensure they have the following options **Disabled**
 * Dark Mode - (Causes conflicts with some parts of the theme)
 * Normalise Classes - (Not used by this theme. Causes a problem with codeblocks. See [#103](https://github.com/TakosThings/Metro-for-Discord/issues/103))
 * Public Servers - (Broken)

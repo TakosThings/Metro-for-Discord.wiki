@@ -1,4 +1,3 @@
 ## Table of Contents
-* [Accent Colours](https://github.com/TakosThings/Metro-for-Discord/wiki/Accent-Colours)
+* [Setup Guide](https://github.com/TakosThings/Metro-for-Discord/wiki/Setup-Guide) (Start here)
 * [Acrylic](https://github.com/TakosThings/Metro-for-Discord/wiki/Acrylic)
-* [Theme Config](https://github.com/TakosThings/Metro-for-Discord/wiki/Theme-Config)

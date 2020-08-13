@@ -1,5 +1,9 @@
+## Requirements
+* An up to date install of Windows 10 with Segoe UI MDL2 Assets font. 
+* English (Traditional or Simplified) as the selected language. The theme relies upon English strings to replace icons.
+
 ## Download
-Download the latest version of the theme from [Releases](https://github.com/TakosThings/Metro-for-Discord/releases)
+Download the latest version of the theme from [releases](https://github.com/TakosThings/Metro-for-Discord/releases)
 
 ℹ _BetterDiscord users must download `Metro_for_Discord.theme.css`_
 

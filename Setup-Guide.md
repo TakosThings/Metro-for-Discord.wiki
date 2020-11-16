@@ -3,8 +3,9 @@
 * English (Traditional or Simplified) as the selected language. The theme relies upon English strings to replace icons.
 
 ## Download
-Download the latest version of the theme from [releases](https://github.com/TakosThings/Metro-for-Discord/releases)
+Download the latest version of the theme from [releases](https://github.com/TakosThings/Metro-for-Discord/releases/latest)
 
+ℹ _Do not clone or download the source code unless you're working on the theme_  
 ℹ _BetterDiscord users must download `Metro_for_Discord.theme.css`_
 
 ## Install

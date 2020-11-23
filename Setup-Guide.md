@@ -22,10 +22,10 @@ BetterDiscord users must ensure they have the following options **Disabled**
 ## Personalisation
 The theme has a variety of options which can easily be modified by editing the CSS file. Note that some options are more complex than others, these will be explained below.
 
-It it recommended you use a good code editor like VSCode, SublimeText, or Notepad++ as Windows Notepad won't cut it.
+It it recommended you use a good code editor like VSCode, SublimeText, or Notepad++.
 
 ### Colours
-These are the first options presented in the user options section at the top of the CSS file. Note that unlike other themes, colours are represented as three groups of numbers separated by commas. Colours within the `:root{}` must always be in this format. The numbers are derived from the RGB values instead of the HEX value most themes use. This allows us to do some CSS tricks you can't normally do otherwise.
+These are the first options presented in the user options section at the top of the CSS file. Note that unlike other themes, colours are represented as three groups of numbers separated by commas (`0 , 120, 215`). Colours within the `:root{}` must always be in this format. The numbers are derived from the RGB values instead of the HEX value most themes use. This allows us to do some CSS tricks you can't normally do otherwise.
 
 #### Accent
 Most people will want to set the theme accent colour to be the same as their Windows accent colour.  
@@ -37,7 +37,7 @@ This changes the colour of links in chat.
 The default colour is _Default Blue_.
 
 #### Voice
-This changes the colour of the ring around the server when you are connected to a voice server.  
+This changes the colour of the ring around the guild when you are connected to RTC.  
 The default colour is _Turf Green_.
 
 ### Acrylic

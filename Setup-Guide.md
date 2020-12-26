@@ -1,5 +1,5 @@
 ## Requirements
-* An up to date install of Windows 10 with Segoe UI MDL2 Assets font. 
+* Windows 10 or the 'Segoe UI MDL2 Assets' fonts installed (minimum version 1.78.) 
 * English (Traditional or Simplified) as the selected language. The theme relies upon English strings to replace icons.
 
 ## Download
@@ -14,6 +14,10 @@ Follow the install instructions for your platform
 * [BetterDiscord](https://i.imgur.com/H7VyWea.png)
 
 ## Setup
+* Enable Dark Mode in User Settings
+* (Optional) Turn 'Chat Font Scaling' to `15px`
+
+### BetterDiscord
 BetterDiscord users must ensure they have the following options **Disabled**
 * Dark Mode - (Causes conflicts with some parts of the theme)
 * Normalise Classes - (Not used by this theme. Causes a problem with codeblocks. See [#103](https://github.com/TakosThings/Metro-for-Discord/issues/103))

@@ -14,7 +14,7 @@ Follow the install instructions for your platform
 * [BetterDiscord](https://i.imgur.com/H7VyWea.png)
 
 ## Setup
-* Enable Dark Mode in User Settings
+* Enable Dark Mode in User Settings. Press `CTRL + comma` if the settings button is missing.
 * (Optional) Turn 'Chat Font Scaling' to `15px`
 
 ### BetterDiscord

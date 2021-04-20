@@ -19,7 +19,6 @@ Follow the install instructions for your platform
 
 ### BetterDiscord
 BetterDiscord users must ensure they have the following options **Disabled**
-* Dark Mode - (Causes conflicts with some parts of the theme)
 * Normalise Classes - (Not used by this theme. Causes a problem with codeblocks. See [#103](https://github.com/TakosThings/Metro-for-Discord/issues/103))
 * Public Servers - (Broken)
 
@@ -63,7 +62,7 @@ The default background does not require blur effects, but if you are using your 
     * `saturate(120%)` helps boost colours through the blur filter
 
 #### Scale Transition
-This option is provided to assist with poor performance when opening User/Server/Channel Settings pages.
+This option is provided to assist with poor performance when opening User/Server/Channel Settings pages. Alternatively, try enabling *Reduced Motion* in Accessibility settings. This is disable most of Discord's animations.
 
 Uncomment `transform: none !important;` to **disable** the scale transition effect when opening User/Server/Channel Settings pages.
 

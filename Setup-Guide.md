@@ -61,11 +61,6 @@ The default background does not require blur effects, but if you are using your 
     * `blur(45px)` to set the blur amount. Higher number = more blur
     * `saturate(120%)` helps boost colours through the blur filter
 
-#### Scale Transition
-This option is provided to assist with poor performance when opening User/Server/Channel Settings pages. Alternatively, try enabling *Reduced Motion* in Accessibility settings. This is disable most of Discord's animations.
-
-Uncomment `transform: none !important;` to **disable** the scale transition effect when opening User/Server/Channel Settings pages.
-
 ### Helpful links
 * [Imgur](https://imgur.com) is the probably the easiest and most reliable option for uploading backgrounds
 * [Wallhaven](https://wallhaven.cc) is an excellent repository of wallpapers, and is quite well organised

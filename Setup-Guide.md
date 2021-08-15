@@ -1,6 +1,8 @@
 ## Requirements
-* Windows 10 or the 'Segoe UI MDL2 Assets' fonts installed (minimum version 1.78.) 
-* English (Traditional or Simplified) as the selected language. The theme relies upon English strings to replace icons.
+* Windows 10 
+* OR the following fonts installed:
+  * Segoe UI MDL2 Assets font (minimum version 1.78)
+  * HoloLens MDL2 Assets font (minimum version 2.02)
 
 ## Download
 Download the latest version of the theme from [releases](https://github.com/TakosThings/Metro-for-Discord/releases/latest)
